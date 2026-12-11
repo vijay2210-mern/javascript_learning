@@ -1,0 +1,23 @@
+{
+  "name": "javascript_core-concept",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/vijay2210-mern/javascript_learning#readme",
+  "bugs": {
+    "url": "https://github.com/vijay2210-mern/javascript_learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vijay2210-mern/javascript_learning.git"
+  },
+  "license": "ISC",
+  "author": "vijay",
+  "type": "commonjs",
+  "main": "arrow.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node": "^27.0.0-alpha.0.3.0"
+  }
+}
